@@ -1,4 +1,4 @@
-# 💰 InsuraPredict AI
+#  InsuraPredict AI
 
 ## 📌 Overview
 
